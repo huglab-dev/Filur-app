@@ -21,6 +21,10 @@ Det här repot innehåller färdiga versioner av appen. Källkoden ligger inte h
 
 ## Det här kan Filur
 
+<p align="center">
+  <img src=".github/features.png" width="900" alt="Filurs funktioner: flikar, en till sex paneler, kopiera och flytta med F5 och F6, Hyllan och Regler. Kortkommandon: Snabböppna ⌘P, Sök i filer ⇧⌘F, Jämför och synka ⌥⌘K, Döp om flera ⌃⌘R, Diskanvändning ⌥⌘U och Arkiv som mappar med Retur">
+</p>
+
 **Paneler och flikar**
 - En till sex paneler sida vid sida, var och en med egna flikar. Dra flikar mellan paneler, eller dra en panel till flikraden.
 - Kopiera och flytta till nästa panel med F5 och F6, som i en klassisk tvåpanelshanterare.
