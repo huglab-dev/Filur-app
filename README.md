@@ -12,7 +12,7 @@
 ---
 
 <p align="center">
-  <img src=".github/screenshot.png" width="900" alt="Filur med två paneler sida vid sida: hemmappen till vänster och skrivbordet till höger, med mappstorlekar och färgade filikoner">
+  <img src=".github/screenshot.png" width="900" alt="Filur med två paneler sida vid sida: en projektmapp med git-status till vänster och Dokument till höger, med flikar, mappstorlekar och färgade filikoner">
 </p>
 
 Filur är skriven för macOS med AppKit, och det tunga arbetet (mappläsning, sortering, sökning, mappstorlekar och git-status) görs av en kärna i Rust. Stora mappar öppnas direkt, och gränssnittet är på svenska.
